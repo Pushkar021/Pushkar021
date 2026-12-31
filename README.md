@@ -1,17 +1,20 @@
 # Pushkar Patel
 
-Full-Stack Developer | Computer Science Undergraduate | Ahmedabad, India
+I build web applications with TypeScript, React and Node.js. I’m a final-year Computer Science and Engineering student in Ahmedabad, looking for a full-stack internship. I’m especially interested in how people review documents and make decisions in web applications.
 
-## About Me
+## Selected projects
 
-I'm a final-year Computer Science Engineering student with a strong interest in full-stack development, backend engineering, and software architecture.
+### [Student Assignment Platform](https://github.com/Pushkar021/college-management)
 
-I enjoy building applications that solve practical problems, with a focus on clean code, efficient database design, and intuitive user experiences.
+Students submit PDFs and faculty review them in separate dashboards. My work on this team project included the upload form, API routes and PDF retrieval. [See my contributions](https://github.com/Pushkar021/college-management#my-contributions).
 
-- Ranked 5th in GTU Computer Science Engineering in Semester 4.
-- Experienced in developing full-stack applications and RESTful APIs.
-- Currently exploring Next.js, system design, and browser extension development.
-- Open to software development internships and collaborative projects.
+### [Blogging platform](https://github.com/Pushkar021/Medium)
+
+Authors publish and edit posts. Readers search by title and save articles to a personal list. The React client and Hono API share validation rules, with data stored in PostgreSQL through Prisma. [Open the demo](https://medium-100x.vercel.app/).
+
+### [Uptiq](https://github.com/Pushkar021/Uptiq) · In progress
+
+I’m building an API monitoring service. The Express backend currently handles authentication, monitor settings and ownership checks. Scheduled checks are next.
 
 ## Technical Skills
 
@@ -25,42 +28,9 @@ I enjoy building applications that solve practical problems, with a focus on cle
 | Tools | Git, GitHub, Postman, VS Code |
 | Authentication | JWT, bcrypt |
 
-## Featured Projects
-
-### Learning Management System
-A role-based platform for managing courses, assignments, student submissions, and faculty evaluations.
-
-**Tech Stack:** React, Node.js, Express.js, MongoDB, JWT, Multer
-
-### Blogging Platform
-A full-stack blogging application supporting user authentication, content creation, and article management.
-
-**Tech Stack:** React, TypeScript, Hono, PostgreSQL, Prisma
-
-### Task Management Application
-A productivity application featuring user authentication, task creation, updates, and deletion.
-
-**Tech Stack:** React, Node.js, Express.js, PostgreSQL, Prisma
-
-### Sports Scheduler
-A web application that provides upcoming cricket and football match schedules through external APIs.
-
-## Currently Exploring
-
-- Scalable backend architecture
-- Database optimization
-- System design fundamentals
-- Browser extension development
-- Server-side rendering and caching
-
 ## Education
 
-**Bachelor of Engineering in Computer Science and Engineering**  
-New L J Institute of Engineering and Technology  
-Gujarat Technological University
+B.E. in Computer Science and Engineering, Gujarat Technological University · Class of 2027  
+Ranked 5th in GTU Computer Science and Engineering in Semester 3.
 
-## Connect With Me
-
-- LinkedIn: [Pushkar Patel](YOUR_LINKEDIN_URL)
-- Portfolio: [Personal Website](YOUR_PORTFOLIO_URL)
-- Email: YOUR_EMAIL
+[Connect on LinkedIn](https://www.linkedin.com/in/pushkar-patel021/)
